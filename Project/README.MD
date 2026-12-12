@@ -117,7 +117,7 @@ plt.show()
 
 To evaluate salary across roles and skills, I narrowed the dataset to analyzed median salaries. I started by examining salary distributions across core data roles, such as Data Scientist, Data Engineer, and Data Analyst to establish a baseline of how salary differs across positions.
 
-Explore the full code and step-by-step analysis: [Salaris_Data_Analyst](3_salaries_data_analyst.ipynb)
+Explore the full code and step-by-step analysis: [Salaries_Data_Analyst](3_salaries_data_analyst.ipynb)
 
 #### Visualize Data
 
@@ -231,10 +231,15 @@ plt.show()
 
 
 # Insights
+
 - SQL and Python rank among the most requested skills across all top 3 data roles, making them the core foundation for data careers, while each role adds its own specialization: BI tools for analysts, cloud and distributed processing for engineers, and statistical modeling for scientists.
-
 - SQL remains the leading skill in every month of the year, with Excel and Python competing closely behind it. Tableau and Power BI holding steady as complementary tools.
-
 - Seniority drives higher pay, and Data Analyst has the lowest median salary among the roles compared, while the highest-paying skills are niche tools and the most in-demand skills sit in a more moderate salary range.
-
 - SQL leads in demand and Python and Tableau offer the best balance of demand and pay, whereas cloud and database skills pay well but remain niche.
+
+# Challenges
+
+This project presented several challenges, but each one offered a valuable learning opportunity:
+- Data Quality Issues: Addressing missing or inconsistent entries demanded careful attention and thorough cleaning methods to preserve the reliability of the analysis.
+- Effective Data Visualization: Translating complex datasets into clear visuals was difficult, yet essential for communicating insights in a compelling and easily understandable way.
+- Balancing Breadth and Depth: Determining how far to explore each analysis, while still maintaining a wide view of the overall job market, required continual judgment to achieve thorough coverage without getting lost in the details.
